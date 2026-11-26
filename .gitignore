@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+target/
+
+# Expo local files
+**/.expo/
+
+# Uploaded documents
+**/uploads/
+
+# Private registry data
+**/doctor_registry.xlsx
+
+# Test documents
+**/test-fixtures/*.pdf
+
+# Python
+.venv/
+__pycache__/
+
+# Logs
+*.log
